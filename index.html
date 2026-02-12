@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Screening Interview Voice Agent</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>Screening Interview Voice Agent</h1>
+        <p>
+          Practice or run a lightweight phone-screen style interview with voice prompts,
+          speech-to-text answers, and instant transcript capture.
+        </p>
+      </header>
+
+      <section class="panel controls">
+        <label for="candidateName">Candidate name</label>
+        <input id="candidateName" type="text" placeholder="Enter candidate name" />
+
+        <label for="role">Role</label>
+        <input id="role" type="text" placeholder="e.g. Frontend Engineer" />
+
+        <div class="button-row">
+          <button id="startBtn">Start interview</button>
+          <button id="answerBtn" disabled>Record answer</button>
+          <button id="nextBtn" disabled>Next question</button>
+          <button id="resetBtn" class="secondary">Reset</button>
+        </div>
+
+        <p id="status" aria-live="polite">Ready.</p>
+      </section>
+
+      <section class="panel question-box">
+        <h2>Current question</h2>
+        <p id="questionText">Press “Start interview” to begin.</p>
+      </section>
+
+      <section class="panel transcript-box">
+        <h2>Interview transcript</h2>
+        <ul id="transcriptList"></ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
